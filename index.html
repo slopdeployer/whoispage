@@ -107,8 +107,8 @@ a > span[aria-hidden]:last-child { font-family: Arial, sans-serif; font-size: .8
 /* Both columns share one document scroll. */
 main {
   display: grid;
-  grid-template-columns: minmax(0,var(--split)) minmax(0,1fr);
-  grid-template-areas: "profile about" "profile work" "post background";
+  grid-template-columns: minmax(0,1fr) minmax(0,var(--split));
+  grid-template-areas: "about profile" "work profile" "background post";
 }
 main > * { min-width: 0; }
 .profile, .highlight {
@@ -175,7 +175,7 @@ figure.frame { width: min(82%,25rem); }
 .links a, .highlight a, .highlight .action { color: var(--ink); }
 
 /* Selected work */
-.about, #work, #background { padding-inline: var(--gutter) max(4.16vw, 2rem); }
+.about, #work, #background { padding-inline: 3.75vw var(--gutter); }
 #work { grid-area: work; padding-top: clamp(1.7rem,2.52vw,3rem); padding-bottom: 1.7rem; }
 .section-title {
   color: var(--ice); display: flex; align-items: center; gap: 1.04rem;
@@ -307,12 +307,12 @@ footer a { font-size: 1.125rem; }
 @media screen {
   @supports selector(main:has(:target)) {
     main {
-      grid-template-areas: "profile about";
+      grid-template-areas: "about profile";
       min-height: calc(100svh - var(--bar) - 2px);
     }
     main > :is(#work,.highlight,#background) { display:none; }
     main:is(:has(#work:target, #podcast:target, #background:target),[data-view="work"]:has(#links:target)) {
-      grid-template-areas: "profile work" "post background";
+      grid-template-areas: "work profile" "background post";
     }
     main:is(:has(#work:target, #podcast:target, #background:target),[data-view="work"]:has(#links:target)) > .about { display:none; }
     main:is(:has(#work:target, #podcast:target, #background:target),[data-view="work"]:has(#links:target)) > :is(#work,#background) { display:block; }
@@ -346,10 +346,10 @@ footer a { font-size: 1.125rem; }
 .episode .stripe { gap: .65rem; }
 @media (min-width: 105em) {
   :root { --split: calc(50% - 12rem); --outer: max(4.35rem,50vw - 48rem); }
-  .profile, .highlight, .topbar .home, footer { padding-inline-start: var(--outer); }
+  .about, #work, #background, .topbar .home, footer { padding-inline-start: var(--outer); }
   .topbar .home { flex-basis: calc(var(--outer) + 10rem); }
-  .profile,.highlight { padding-inline-end: 4.35rem; }
-  .about, #work, #background, footer { padding-inline-end: var(--outer); }
+  .profile,.highlight { padding-inline-start: 4.35rem; }
+  .profile, .highlight, footer { padding-inline-end: var(--outer); }
   .screen { inset-inline: -4.35rem; }
   .first { width: min(85%,28rem); }
 }
