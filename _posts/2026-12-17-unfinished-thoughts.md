@@ -2,16 +2,10 @@
 layout: essay
 title: "here's people who have influenced me + some unfinished thoughts"
 lang: en
-summary: "On my old website I listed free will as a pseudoquestion. A few paragraphs later I gave it an address."
+summary: "I’m an amateur generalist. I’ve had very broad special interests from the get-go."
 ---
 
 I used to have a section on remu.is called *About my thinking*.
-
-One of the ideas I liked enough to put on there was that free will is a pseudoquestion. A few paragraphs later I’d gone to the trouble of specifying its whereabouts.
-
-*An arm’s length from action.*
-
-I think I’ll leave both in.
 
 I’m an amateur generalist. I’ve had very broad special interests from the get-go. Philosophy, logic, psychology, psychiatry, cognition, biology, sociology, history, literature, politics, economics, finance, the internet, culture, computers, cryptography, privacy, cybersecurity, hacking and biohacking, just to name a few.
 
