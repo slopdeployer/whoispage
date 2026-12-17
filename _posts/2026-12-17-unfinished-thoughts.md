@@ -1,6 +1,6 @@
 ---
 layout: essay
-title: "here's to people who have influenced my thinking + some unfinished thoughts"
+title: "here's people who have influenced me + some unfinished thoughts"
 lang: en
 summary: "On my old website I listed free will as a pseudoquestion. A few paragraphs later I gave it an address."
 ---
