@@ -1,0 +1,16 @@
+---
+layout: shell
+---
+  <main class="reader" id="content" tabindex="-1">
+    <article>
+      <header>
+        <a class="all-essays" href="{{ '/thinks/' | relative_url }}" lang="en"><span aria-hidden="true">←</span> All essays</a>
+        <h1>{{ page.title | escape }}</h1>
+        <p class="byline">Remu <span aria-hidden="true">/</span> <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y-%m-%d' }}</time></p>
+      </header>
+      <div class="prose">
+        {{ content }}
+      </div>
+    </article>
+    <a class="all-essays" href="{{ '/thinks/' | relative_url }}" lang="en"><span aria-hidden="true">←</span> All essays</a>
+  </main>

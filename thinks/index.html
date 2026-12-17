@@ -1,0 +1,33 @@
+---
+layout: shell
+title: Thinks · Essays by Remu
+summary: Essays by Remu.
+---
+  <main class="journal" id="content" tabindex="-1">
+    {% include profile.html %}
+
+    <section class="about archive" aria-labelledby="thinks-title">
+      <header class="section-title">
+        <span aria-hidden="true">$ ls -t</span>
+        <span>Essays</span>
+      </header>
+      <h2 id="thinks-title">Thinks</h2>
+      {% include desk.svg %}
+
+      {% if site.posts.size > 0 %}
+      <ol class="essays" aria-label="Essays, newest first">
+        {% for post in site.posts %}
+        <li>
+          <a class="entry" href="{{ post.url | relative_url }}" lang="{{ post.lang | default: 'en' | escape }}">
+            <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%Y-%m-%d' }}</time>
+            <h3>{{ post.title | escape }}</h3>
+            {% if post.summary %}<p>{{ post.summary | escape }}</p>{% endif %}
+          </a>
+        </li>
+        {% endfor %}
+      </ol>
+      {% else %}
+      <p class="empty-archive">No essays published yet.</p>
+      {% endif %}
+    </section>
+  </main>

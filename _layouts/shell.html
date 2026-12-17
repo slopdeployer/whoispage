@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' | escape }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171a19">
+  <meta name="description" content="{{ page.summary | default: page.title | strip_html | strip_newlines | escape }}">
+  <title>{{ page.title | escape }}{% if page.date %} · Remu{% endif %}</title>
+  <style>
+{% include fonts.css %}
+{% include site.css %}
+{% unless page.cv %}{% include thinks.css %}{% endunless %}
+
+  </style>
+</head>
+<body id="top">
+  <a lang="en" class="skip" href="#content">Skip to content</a>
+  {% unless page.cv %}{% assign home = '/' | relative_url %}{% endunless %}
+  <header class="topbar" lang="en">
+    <a class="home" aria-label="remu.is" href="{{ home }}#top"><span aria-hidden="true">&gt;_</span> <b>remu.is</b></a>
+    <nav aria-label="Site" class="menu">
+      <a href="{{ home }}#about">About</a>
+      <a href="{{ home }}#work">Work</a>
+      <a href="{{ home }}#background">Background</a>
+      <a href="{{ '/thinks/' | relative_url }}"{% unless page.cv %} aria-current="page"{% endunless %}>Thinks</a>
+      <a href="{{ home }}#links">Links</a>
+    </nav>
+    <span class="rails" aria-hidden="true"></span>
+  </header>
+
+{{ content }}
+
+  <footer lang="en">
+    <p>Remu</p>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+  <script>
+(() => {
+  const bar = document.querySelector('.topbar');
+  const menu = Array.from(bar.querySelectorAll('.menu a'));
+  const links = document.getElementById('links');
+  const main = document.querySelector('main');
+  const historySection = document.getElementById('background');
+  const place = document.querySelector('.place');
+  const bio = document.querySelector('.bio');
+  if (!bio) return;
+  const narrow = matchMedia('(max-width: 51.99em)');
+
+  // Keep the location in one place in the document, even across a resize.
+  function positionPlace() {
+    (narrow.matches ? bio : bar).append(place);
+  }
+  positionPlace();
+  narrow.addEventListener('change', positionPlace);
+
+  if (!historySection) return;
+  // The text remains authoritative. Bars share the same scale, starting with the oldest role.
+  const ranges = Array.from(document.querySelectorAll('.when'), item => {
+    const [start, end] = item.querySelector('.period').textContent.trim().split('–');
+    return {start: Number(start), end: end === 'ongoing' ? null : Number(end), el: item.querySelector('.range')};
+  });
+  const first = Math.min(...ranges.map(row => row.start));
+  const current = Math.max(new Date().getFullYear(), ...ranges.map(row => row.end || row.start));
+  const percentage = years => (100 * years / Math.max(1, current - first)) + '%';
+  for (const {start, end, el} of ranges) {
+    el.dataset.end = end === null ? 'open' : 'closed';
+    el.style.setProperty('--tick', percentage(1));
+    el.style.setProperty('--origin', percentage(start - first));
+    el.style.setProperty('--length', percentage((end || current) - start));
+  }
+
+  // Scroll changes the visual selection only. Native anchors keep history and focus.
+  let frame = 0;
+  function paintMenu() {
+    frame = 0;
+    const headerBottom = Math.max(0, bar.getBoundingClientRect().bottom);
+    const targetLine = Math.max(headerBottom + 8, window.innerHeight * .35);
+    const linkBox = links.getBoundingClientRect();
+    const reachedEnd = window.scrollY > 0 &&
+      window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+    const projectPage = ['#work','#podcast','#background'].includes(location.hash)
+      || (location.hash === '#links' && main.dataset.view === 'work');
+    const view = projectPage ? 'work' : 'about';
+    if (main.dataset.view !== view) main.dataset.view = view;
+    const atHistory = projectPage &&
+      (reachedEnd || historySection.getBoundingClientRect().top <= targetLine);
+    const atLinks = linkBox.bottom > headerBottom && linkBox.top < window.innerHeight &&
+      (links.contains(document.activeElement) || location.hash === '#links');
+    const hash = atLinks ? '#links' : atHistory ? '#background' : projectPage ? '#work' : '#about';
+    // The skip link follows the current view for keyboard users.
+    const skip = document.querySelector('.skip');
+    const destination = projectPage ? (atHistory ? '#background' : '#work') : '#about-title';
+    if (skip.hash !== destination) skip.hash = destination;
+    for (const link of menu) {
+      if (link.hash === hash) {
+        if (!link.hasAttribute('aria-current')) link.setAttribute('aria-current', 'location');
+      } else if (link.hasAttribute('aria-current')) {
+        link.removeAttribute('aria-current');
+      }
+    }
+  }
+  function queuePaint() {
+    if (!frame) frame = requestAnimationFrame(paintMenu);
+  }
+  for (const event of ['scroll', 'resize', 'hashchange', 'pageshow', 'focusin', 'focusout']) {
+    window.addEventListener(event, queuePaint, {passive:true});
+  }
+  paintMenu();
+  if (document.fonts) document.fonts.ready.then(queuePaint);
+})();
+
+  </script>
+{% include font-licenses.html %}
+</body>
+</html>

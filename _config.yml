@@ -1,0 +1,11 @@
+title: Remu
+baseurl: /whoispage
+timezone: Europe/Helsinki
+permalink: /thinks/:title/
+future: false
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: essay
