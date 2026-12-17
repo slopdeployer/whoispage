@@ -2,95 +2,65 @@
 layout: essay
 title: "here's people who have influenced me + some unfinished thoughts"
 lang: en
-summary: "I’m an amateur generalist. I’ve had very broad special interests from the get-go."
+summary: "People are rarely rational, intelligent or wise. They are, above all, imaginative."
 ---
 
-I used to have a section on remu.is called *About my thinking*.
+I’m an amateur generalist from northern Finland. I live in Helsinki.
 
-I’m an amateur generalist. I’ve had very broad special interests from the get-go. Philosophy, logic, psychology, psychiatry, cognition, biology, sociology, history, literature, politics, economics, finance, the internet, culture, computers, cryptography, privacy, cybersecurity, hacking and biohacking, just to name a few.
+I’ve had a fairly broad range of special interests from the get-go. They include philosophy, logic, psychology, psychiatry, cognition, biology, sociology, history, literature, politics, economics, finance, the internet, culture, computers, cryptography, privacy, cybersecurity, hacking and biohacking, just to name a few.
 
-I’m also into photography, cinematography and different forms of street art. I listen to electronic music, hip-hop, jazz, hippie rock and some black metal. Unfortunately, I wasn’t gifted with any musical talent to create music myself.
+I’ve been physically active all my life. I’ve done martial arts, skateboarding, snowboarding, hiking, wilderness survival, rock climbing, bouldering, powerlifting, cycling, running, cold water swimming and extreme sauna, all at least semi-seriously.
 
-I found a useful disclaimer at the end of the paragraph about sports. I’d done martial arts, skateboarding, snowboarding, hiking, wilderness survival, rock climbing, bouldering, powerlifting, cycling, running, cold water swimming and extreme sauna, *all at least semi-seriously*.
+I also do photography, cinematography and various forms of street art. I listen to electronic music, hip-hop, jazz, hippie rock and some black metal. My musical talent is limited to listening.
 
-I should probably have put that at the top of the page.
+## About my thinking
 
-## People I owe a shout-out to
+I owe much of my worldview to Daniel Kahneman, Nassim Taleb, Dale Carnegie, Abraham Lincoln, Friedrich Nietzsche, David Hume, Karl Popper, Robert M. Pirsig, Carl Jung, J. K. Rowling, Stephen Hawking, Roger Penrose, George Orwell and David Graber.
 
-Daniel Kahneman, Nassim Taleb, Dale Carnegie, Abraham Lincoln, Friedrich Nietzsche, David Hume, Karl Popper, Robert M. Pirsig, Carl Jung and J. K. Rowling.
+Jordan B. Peterson, Satoshi Nakamoto, Saifedean Ammous, Andreas Antonopoulos, Edward Snowden, Kari Enqvist, Esa Saarinen, Mikko Hyppönen, Henry Soinnunmaa, Joe Rogan, Jocko Willink, John C. Lilly, Tony Allen and moot have also had a considerable influence on me.
 
-Stephen Hawking, Roger Penrose, George Orwell, David Graber, Jordan B. Peterson, Satoshi Nakamoto, Saifedean Ammous, Andreas Antonopoulos and Edward Snowden.
+One idea I’ve picked up from others is that the purpose of a system is what it does. I like thinking of sociology as an exercise in imagination and philosophy as a form of concept engineering.
 
-Kari Enqvist, Esa Saarinen, Mikko Hyppönen, Henry Soinnunmaa, Joe Rogan, Jocko Willink, John C. Lilly, Tony Allen and moot.
+I’m interested in sceptical empiricism, fuzzy logic, non-cognitivism, cybernetics, relevance realisation and the collective unconscious. I also like the idea that free will is a pseudoquestion.
 
-All 28 of them have heavily influenced my worldview. On the old page I gave them one paragraph. The next one was for concepts I’d picked up from other people.
+I’m drawn to individualism and also to non-dualism. I’m interested in deism and in the idea of God as conscience.
 
-Skeptical empiricism, fuzzy logic, non-cognitivism, relevance realization, the collective unconscious, God as conscience. Individualism, but also non-dualism. Deism, agorism, piratism, imagined communities, rat utopia, rent-seeking, financialization, elite overproduction and gerontocracy.
+Other interests of mine include agorism, piratism, imagined communities, rat utopia, rent-seeking, financialisation, elite overproduction and gerontocracy.
 
-Cybernetics. *The purpose of a system is what it does.* Sociology as imagination. Philosophy as concept engineering. Eternal recurrence and conformal cyclic cosmology.
+I keep coming back to eternal recurrence and conformal cyclic cosmology.
 
-Then came the heading *Some unfinished thoughts that I think I synthesized*.
+## Some unfinished thoughts I think are my own
 
-I’d like to stress the *I think*.
+I’ve been thinking about an intersubjective theory of value, passive anarchism and what I’ve called *country-not-state*.
 
-## Rationality, intelligence and wisdom
+Freedom means being liable for the consequences of your actions. Tyranny is a bailout.
 
-In my shorthand, rationality is following instructions (deduction). Intelligence is pattern recognition (induction). Wisdom is error correction (abduction). I don’t think the three necessarily overlap.
+I find independence and sovereignty more useful concepts than freedom and liberty. I think the world is already ancap.
 
-I think people are rarely rational, intelligent or wise, but above all we’re imaginative. Give a roomful of people the same problem and they’ll come up with all sorts of ways of going about it. If the conditions change, chances are somebody’s already trying something that works under the new conditions. That’s quite handy for the survival of the species.
+Rationality is following instructions (deduction), intelligence is pattern recognition (induction) and wisdom is error correction (abduction). The three don’t necessarily overlap.
 
-One useful thing about human diversity is that we get control groups. Without them we’re easily fooled by survivorship bias, and every now and then we get crushed by unknown unknowns.
+People are rarely rational, intelligent or wise. They are, above all, imaginative.
 
-Because humans are imaginative, adaptable and diverse, very few rules apply across the board. We do have some heuristics. Foolishness is the inability to detect and apply useful heuristics in context.
+An individual’s ability to adapt and survive depends on their imagination. People are diverse because they’re imaginative. The survival of the species depends on that diversity and our ability to adapt.
 
-Now, where’s the free will?
+I don’t think diversity implies social entropy. It gives us control groups. Without control groups we’re fooled by survivorship bias and crushed by unknown unknowns.
 
-I think my behaviour is a pattern shaped largely by my past. If I can catch myself doing the same stupid thing over and over again, I can deliberately practise doing something else until that, too, becomes automatic.
+Given how imaginative, adaptable and diverse people are, very few rules about human behaviour apply universally. We rely on heuristics. Foolishness is the inability to recognise and apply a useful heuristic in the right context.
 
-In other words, I get some say in what my past will be.
+If free will exists, it’s at arm’s length from action. I suspect it has something to do with reinforcement learning. If I can reflect on my own thinking (metacognition), I can use reinforcement to change my own patterns of behaviour. To that extent, I can steer my own will.
 
-That’s where I’d go looking for free will, if it exists. Somewhere in the feedback loop between observing my own behaviour and reinforcing a different pattern. Second-order thinking. An arm’s length from action.
+Because people are more imaginative than rational, I don’t think there are any efficient markets. I do think markets are the least inefficient way of organising human endeavour.
 
-Of course, I may have just explained how I learn things and left the question of free will exactly where I found it.
+Systems with feedback loops, such as markets and evolution, mainly reward accurate predictions. That’s why the human mind is a prediction machine and why so much of our behaviour follows patterns we’ve learned in the past.
 
-## Predictions and consequences
+That’s also why I think rationality is only possible in hindsight (*a posteriori*). If we make any free decisions, I think we make them at the level of second-order thinking. Free will is much easier to account for in a theory of action than it is to observe in practice.
 
-I think the human mind is a prediction machine. I also suspect rationality is only possible in hindsight. *A posteriori.*
+Imagination, together with wisdom, makes for accurate predictions. And that’s how to win in the game of life.
 
-As for what to do about the future, I’d left myself the following instructions.
+Bitcoin could solve the Fermi paradox if it lowered our time preference enough for us to develop a galactic civilisation.
 
-> Imagination, together with wisdom, makes for accurate predictions. And that is how to win in the game of life.
+The heat death of the universe is the Big Bang. Space-time is a pulse. It might not be the next beat, but at some point we’ll wake up on a beat identical to this one.
 
-I suspect feedback loops like markets and evolution predominantly reward prediction accuracy. Given how much more imaginative than rational people are, I don’t think there are efficient markets. I do think markets are the least inefficient way of organizing human endeavour.
+If so, the real categorical imperative is to assume that your past is also your future. Whatever consequences of your actions you’ve had to live with once, you’ll have to live with infinitely many times.
 
-What happens when I get to make the prediction and you have to live with the consequences?
-
-> Freedom is the liability of consequences. Tyranny is a bail-out.
-
-I wrote that I found independence and sovereignty more useful concepts than freedom and liberty. A few of the political and economic thoughts on the page were so unfinished that I’d only managed to give them names.
-
-*The intersubjective theory of value.*
-
-*Passive anarchism.*
-
-*Country-not-state.*
-
-And then, with no further explanation whatsoever, *the world is already ancap.*
-
-## A slight change of scale
-
-I also had a one-sentence stab at the Fermi paradox.
-
-> Bitcoin could be the solution to the Fermi paradox if it inaugurates a low enough time preference needed for galactic civilization.
-
-How low would your time preference have to be to start working on something whose first beneficiaries won’t be born for another thousand years?
-
-From there it was only one more paragraph to the end of the universe.
-
-*The heat death is the big bang. Space-time is a pulse.*
-
-It might not be the next beat, but suppose at some point we wake up on an identical one.
-
-That would make for a pretty demanding categorical imperative. Assume your past is also your future. For every consequence of your actions you’ve had to put up with once, you’ll have to put up with it infinitely many times.
-
-There’s also a chance I happened to spawn in a Boltzmann brain iteration, which is relieving because then all of this is just a dream.
+Then again, I might have spawned as a Boltzmann brain, which is a relief because it means all of this is just a dream.
