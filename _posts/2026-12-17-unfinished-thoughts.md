@@ -35,10 +35,6 @@ I’d like to stress the *I think*.
 
 ## The second attempt
 
-Say I’m bouldering. I reach for the next hold, my foot slips and I land on my ass.
-
-Someone tells me to put my left foot a bit higher. I can follow that instruction. I can also sit on the mat for an hour, watch other people climb and get pretty good at predicting who’s going to fall off. I can still be spectacularly wrong about why I fell off in the first place.
-
 In my shorthand, rationality is following instructions (deduction). Intelligence is pattern recognition (induction). Wisdom is error correction (abduction). I don’t think the three necessarily overlap.
 
 Before I get back on the wall I can fall off it a dozen different ways in my head.
