@@ -37,8 +37,6 @@ I’d like to stress the *I think*.
 
 In my shorthand, rationality is following instructions (deduction). Intelligence is pattern recognition (induction). Wisdom is error correction (abduction). I don’t think the three necessarily overlap.
 
-Before I get back on the wall I can fall off it a dozen different ways in my head.
-
 I think people are rarely rational, intelligent or wise, but above all we’re imaginative. Give a roomful of people the same problem and they’ll come up with all sorts of ways of going about it. If the conditions change, chances are somebody’s already trying something that works under the new conditions. That’s quite handy for the survival of the species.
 
 Suppose everybody who made it to the top put their left foot higher. How many of the people who fell off did the exact same thing? Did anybody try it the other way?
