@@ -1,5 +1,6 @@
 title: Remu
-baseurl: /whoispage
+url: "https://remu.sh"
+baseurl: ""
 timezone: Europe/Helsinki
 permalink: /thinks/:title/
 future: false
