@@ -78,7 +78,7 @@
     const linkBox = links.getBoundingClientRect();
     const reachedEnd = window.scrollY > 0 &&
       window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
-    const projectPage = ['#work','#podcast','#background'].includes(location.hash)
+    const projectPage = ['#work','#podcast','#photos','#background'].includes(location.hash)
       || (location.hash === '#links' && main.dataset.view === 'work');
     const view = projectPage ? 'work' : 'about';
     if (main.dataset.view !== view) main.dataset.view = view;
