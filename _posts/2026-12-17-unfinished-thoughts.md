@@ -33,7 +33,7 @@ Then came the heading *Some unfinished thoughts that I think I synthesized*.
 
 I’d like to stress the *I think*.
 
-## The second attempt
+## Rationality, intelligence and wisdom
 
 In my shorthand, rationality is following instructions (deduction). Intelligence is pattern recognition (induction). Wisdom is error correction (abduction). I don’t think the three necessarily overlap.
 
@@ -41,19 +41,19 @@ I think people are rarely rational, intelligent or wise, but above all we’re i
 
 One useful thing about human diversity is that we get control groups. Without them we’re easily fooled by survivorship bias, and every now and then we get crushed by unknown unknowns.
 
-“Put your left foot higher” might be a perfectly good heuristic. It would help to know how long my legs are. Foolishness is the inability to detect and apply useful heuristics in context.
+Because humans are imaginative, adaptable and diverse, very few rules apply across the board. We do have some heuristics. Foolishness is the inability to detect and apply useful heuristics in context.
 
 Now, where’s the free will?
 
-By the time my foot slips, what I do in the next fraction of a second has an awful lot to do with my past. If I can catch myself doing the same stupid thing over and over again, I can deliberately practise doing something else until that, too, becomes automatic.
+I think my behaviour is a pattern shaped largely by my past. If I can catch myself doing the same stupid thing over and over again, I can deliberately practise doing something else until that, too, becomes automatic.
 
-In other words, I get some say in what my past will be the next time I’m on the wall.
+In other words, I get some say in what my past will be.
 
 That’s where I’d go looking for free will, if it exists. Somewhere in the feedback loop between observing my own behaviour and reinforcing a different pattern. Second-order thinking. An arm’s length from action.
 
 Of course, I may have just explained how I learn things and left the question of free will exactly where I found it.
 
-## Who gets to fall on their ass?
+## Predictions and consequences
 
 I think the human mind is a prediction machine. I also suspect rationality is only possible in hindsight. *A posteriori.*
 
@@ -63,9 +63,7 @@ As for what to do about the future, I’d left myself the following instructions
 
 I suspect feedback loops like markets and evolution predominantly reward prediction accuracy. Given how much more imaginative than rational people are, I don’t think there are efficient markets. I do think markets are the least inefficient way of organizing human endeavour.
 
-If I predict that my foot will stick and it doesn’t, I get some pretty immediate feedback.
-
-What happens when I get to make the prediction and you get to do the falling?
+What happens when I get to make the prediction and you have to live with the consequences?
 
 > Freedom is the liability of consequences. Tyranny is a bail-out.
 
@@ -94,7 +92,5 @@ From there it was only one more paragraph to the end of the universe.
 It might not be the next beat, but suppose at some point we wake up on an identical one.
 
 That would make for a pretty demanding categorical imperative. Assume your past is also your future. For every consequence of your actions you’ve had to put up with once, you’ll have to put up with it infinitely many times.
-
-If it’s an identical beat, how the hell am I going to remember to put my left foot higher?
 
 There’s also a chance I happened to spawn in a Boltzmann brain iteration, which is relieving because then all of this is just a dream.
