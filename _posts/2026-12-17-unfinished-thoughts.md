@@ -39,8 +39,6 @@ In my shorthand, rationality is following instructions (deduction). Intelligence
 
 I think people are rarely rational, intelligent or wise, but above all we’re imaginative. Give a roomful of people the same problem and they’ll come up with all sorts of ways of going about it. If the conditions change, chances are somebody’s already trying something that works under the new conditions. That’s quite handy for the survival of the species.
 
-Suppose everybody who made it to the top put their left foot higher. How many of the people who fell off did the exact same thing? Did anybody try it the other way?
-
 One useful thing about human diversity is that we get control groups. Without them we’re easily fooled by survivorship bias, and every now and then we get crushed by unknown unknowns.
 
 “Put your left foot higher” might be a perfectly good heuristic. It would help to know how long my legs are. Foolishness is the inability to detect and apply useful heuristics in context.
